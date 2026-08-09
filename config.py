@@ -12,7 +12,7 @@ class Settings:
     openrouter_model: str = ""
     wake_word: str = "nezuko"
     wake_word_enabled: bool = False
-    tts_language: str = "en"
+    tts_language: str = "hi"
     log_level: str = "INFO"
     context_window: int = 8
     database_path: Path = Path("data/nezuko.db")
@@ -27,7 +27,7 @@ class Settings:
             openrouter_model=os.getenv("OPENROUTER_MODEL", ""),
             wake_word=os.getenv("WAKE_WORD", "nezuko"),
             wake_word_enabled=os.getenv("WAKE_WORD_ENABLED", "false").lower() == "true",
-            tts_language=os.getenv("TTS_LANGUAGE", "en"),
+            tts_language=os.getenv("TTS_LANGUAGE", "hi"),
             log_level=os.getenv("LOG_LEVEL", "INFO"),
             context_window=int(os.getenv("CONTEXT_WINDOW", "8")),
             database_path=Path(os.getenv("DATABASE_PATH", "data/nezuko.db")),
